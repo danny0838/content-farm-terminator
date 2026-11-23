@@ -1,7 +1,7 @@
 ! Title: Extra Content Farm Filters
 ! Description: Extra filter for content-farm-like sites, mostly aggregated from other sources.
 ! Expires: 3 days
-! Last modified: 2026-11-15T23:30:27+00:00
+! Last modified: 2026-11-23T00:27:36+00:00
 ! Homepage: https://danny0838.github.io/content-farm-terminator/
 ! Licence: MIT License
 ! Source: https://danny0838.github.io/content-farm-terminator/files/blocklist-ubo/extra-content-farms.txt
@@ -2960,7 +2960,6 @@ hqyman.cn  #!nonpnt
 369369.xyz  #!nonpnt
 3cwu.com  #!nonpnt
 /^https?://(?:[\w-]+\.)*(?:4hou\.com/posts/.*)$/$doc  #!nonpnt
-4meahc.com  #!nonpnt
 /^https?://(?:[\w-]+\.)*(?:51cto\.com/topic/.*)$/$doc  #!nonpnt
 51offer.com  #!nonpnt
 51xuexiaoyi.com  #!nonpnt
@@ -2998,7 +2997,6 @@ awshao.com  #!nonpnt
 baidu.com  #!nonpnt
 /^https?://(?:[\w-]+\.)*(?:baidu\.com/s\?word=.*)$/$doc  #!nonpnt
 bangjun168.com  #!nonpnt
-barber-klipp.com  #!nonpnt
 bbjkw.net  #!nonpnt
 beeeup.com  #!nonpnt
 bit86.cn  #!nonpnt
@@ -3034,7 +3032,6 @@ cspfocus.cn  #!nonpnt
 dadighost.com  #!nonpnt
 daimafans.com  #!nonpnt
 daixieessay.com  #!nonpnt
-daka111.cn  #!nonpnt
 dav01.com  #!nonpnt
 /^https?://(?:[\w-]+\.)*(?:dealmoon\.co\.uk/top/.*)$/$doc  #!nonpnt
 debian8.com  #!nonpnt
@@ -3098,7 +3095,6 @@ heyloadsmmkr.ru.com  #!nonpnt
 hnce.org  #!nonpnt
 hnfangkeyi.com  #!nonpnt
 homedo.com  #!nonpnt
-hongniuxinxi.com  #!nonpnt
 hooos.com  #!nonpnt
 hostphb.com  #!nonpnt
 howtl.com  #!nonpnt
@@ -3216,7 +3212,6 @@ rukomos.ru  #!nonpnt
 safetydetectives.com  #!nonpnt
 saintlad.com  #!nonpnt
 saoyu.com  #!nonpnt
-sefyc.com  #!nonpnt
 shejiben.com  #!nonpnt
 shihuishuo.com  #!nonpnt
 shijiyin.com  #!nonpnt
@@ -3360,7 +3355,6 @@ zol.com.cn  #!nonpnt
 369.bi  #!nonpnt
 3g.163.com  #!nonpnt
 3g.china.com  #!nonpnt
-4000571780.com  #!nonpnt
 47.242.32.226  #!nonpnt
 821113.com  #!nonpnt
 996yx.com  #!nonpnt
@@ -3414,7 +3408,6 @@ f5.pm  #!nonpnt
 ggchewl.com  #!nonpnt
 giskaa.com  #!nonpnt
 /^https?://(?:github\.com/qyyd5g/.*)$/$doc  #!nonpnt
-hairunwatertr.com  #!nonpnt
 hantenglaw.com  #!nonpnt
 herexjabar.over-blog.com  #!nonpnt
 homiemall.com  #!nonpnt
@@ -3657,7 +3650,6 @@ maill.com.cn  #!nonpnt
 miaoshoulu.net  #!nonpnt
 miliol.org  #!nonpnt
 mintcx.com  #!nonpnt
-mintwl.com  #!nonpnt
 mlook.mobi  #!nonpnt
 mscto.com  #!nonpnt
 mxj.com.cn  #!nonpnt
@@ -3762,7 +3754,6 @@ xspdf.com  #!nonpnt
 xz7.com  #!nonpnt
 y5.hk  #!nonpnt
 yinyids.com  #!nonpnt
-yiper.org  #!nonpnt
 yixinit.com  #!nonpnt
 yiyisoft.com  #!nonpnt
 ylfjs.com  #!nonpnt
