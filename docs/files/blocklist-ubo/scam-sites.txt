@@ -2,7 +2,7 @@
 ! Description: Filter for scam sites. Mostly aggregrated from governmental sources, such as Ministry
 !     of Digital Affairs and National Police Agency of Taiwan.
 ! Expires: 3 days
-! Last modified: 2026-11-23T00:27:36+00:00
+! Last modified: 2026-11-30T01:37:10+00:00
 ! Homepage: https://danny0838.github.io/content-farm-terminator/
 ! Licence: MIT License
 ! Source: https://danny0838.github.io/content-farm-terminator/files/blocklist-ubo/scam-sites.txt
@@ -32395,7 +32395,7 @@ navers-shop.com  #!165jtz
 bexcet.com  #!165jtz
 ppsd.pro  #!165jtz
 # aggregation: #!165scams
-# source: https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/29E8E643-88ED-4952-B21E-BD42A3B7108C/resource/57899B46-370B-4A03-A5C4-BC6C49053EC1/download
+# source: https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/29E8E643-88ED-4952-B21E-BD42A3B7108C/resource/EE729886-B4AC-4667-80B2-347102658458/download
 # homepage: https://data.gov.tw/dataset/176455
 bbhhshf.cc  #!165scams
 web.criptonite.vip  #!165scams

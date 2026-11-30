@@ -1,6 +1,6 @@
 # Title: Extra Content Farm Filters
 # Description: Extra filter for content-farm-like sites, mostly aggregated from other sources.
-# Last modified: 2026-11-23T00:27:36+00:00
+# Last modified: 2026-11-30T01:37:10+00:00
 # Homepage: https://danny0838.github.io/content-farm-terminator/
 # Licence: MIT License
 # Source: https://danny0838.github.io/content-farm-terminator/files/blocklist-hosts/extra-content-farms.txt
@@ -3445,7 +3445,6 @@
 0.0.0.0 218900.com  #!nonpnt
 0.0.0.0 21ic.com  #!nonpnt
 0.0.0.0 2265.com  #!nonpnt
-0.0.0.0 2616.com.cn  #!nonpnt
 0.0.0.0 295a.com  #!nonpnt
 0.0.0.0 329329.com  #!nonpnt
 0.0.0.0 32r.com  #!nonpnt
@@ -3601,7 +3600,6 @@
 0.0.0.0 pinlue.com  #!nonpnt
 0.0.0.0 price.com.hk  #!nonpnt
 0.0.0.0 programmersought.com  #!nonpnt
-0.0.0.0 qcnsw.com  #!nonpnt
 0.0.0.0 qedev.com  #!nonpnt
 0.0.0.0 qianchusai.com  #!nonpnt
 0.0.0.0 qingtingip.com  #!nonpnt
@@ -3979,6 +3977,7 @@
 0.0.0.0 1888generator.com  #!yesil
 0.0.0.0 218574.com  #!yesil
 0.0.0.0 235249.com  #!yesil
+0.0.0.0 2616.com.cn  #!yesil
 0.0.0.0 28f57.com  #!yesil
 0.0.0.0 3114114.com  #!yesil
 0.0.0.0 315yn.com  #!yesil
