@@ -1,7 +1,7 @@
 ! Title: Extra Content Farm Filters
 ! Description: Extra filter for content-farm-like sites, mostly aggregated from other sources.
 ! Expires: 3 days
-! Last modified: 2026-11-30T01:37:10+00:00
+! Last modified: 2026-12-07T01:29:19+00:00
 ! Homepage: https://danny0838.github.io/content-farm-terminator/
 ! Licence: MIT License
 ! Source: https://danny0838.github.io/content-farm-terminator/files/blocklist-ubo/extra-content-farms.txt
@@ -3051,7 +3051,6 @@ dyecn.com  #!nonpnt
 dz-x.net  #!nonpnt
 eastwriting.com  #!nonpnt
 edianyun.com  #!nonpnt
-edition-eltern.com  #!nonpnt
 edoghaitao.com  #!nonpnt
 eeyyoo.com.cn  #!nonpnt
 enkj.com  #!nonpnt
@@ -3506,7 +3505,6 @@ windowsbulletin.com  #!nonpnt
 /^https?://(?:www\.163\.com/dy/article/.*)$/$doc  #!nonpnt
 1984w.com  #!nonpnt
 1itao.com  #!nonpnt
-218900.com  #!nonpnt
 21ic.com  #!nonpnt
 2265.com  #!nonpnt
 295a.com  #!nonpnt
