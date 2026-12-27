@@ -1,7 +1,7 @@
 ! Title: Extra Content Farm Filters
 ! Description: Extra filter for content-farm-like sites, mostly aggregated from other sources.
 ! Expires: 3 days
-! Last modified: 2026-12-20T22:47:57+00:00
+! Last modified: 2026-12-27T23:14:43+00:00
 ! Homepage: https://danny0838.github.io/content-farm-terminator/
 ! Licence: MIT License
 ! Source: https://danny0838.github.io/content-farm-terminator/files/blocklist-ubo/extra-content-farms.txt
@@ -2954,7 +2954,6 @@ hqyman.cn  #!nonpnt
 226.195  #!nonpnt
 2maka.com  #!nonpnt
 300m-team.com  #!nonpnt
-361shipin.com  #!nonpnt
 361t.org  #!nonpnt
 365seal.com  #!nonpnt
 369369.xyz  #!nonpnt
@@ -3214,7 +3213,6 @@ shijiyin.com  #!nonpnt
 shluqu.cn  #!nonpnt
 shopwtn.com  #!nonpnt
 shoujishu.com  #!nonpnt
-shtaxi.com  #!nonpnt
 shyaki.com  #!nonpnt
 sirhow.com  #!nonpnt
 sjzjgbj.com  #!nonpnt
@@ -3258,7 +3256,6 @@ topvpnguides.com  #!nonpnt
 /^https?://(?:[\w-]+\.)*(?:toutiao\.com/search/.*)$/$doc  #!nonpnt
 /^https?://(?:[\w-]+\.)*(?:toutiao\.com/search\?keyword=.*)$/$doc  #!nonpnt
 toutiao.io  #!nonpnt
-tpyyes.com  #!nonpnt
 tumblr.com  #!nonpnt
 tumpik.com  #!nonpnt
 turnoffthelights.com  #!nonpnt
@@ -3400,7 +3397,6 @@ email.tenxunqq.net  #!nonpnt
 essaymin.com  #!nonpnt
 exmail-qq.cc  #!nonpnt
 f5.pm  #!nonpnt
-ggchewl.com  #!nonpnt
 giskaa.com  #!nonpnt
 /^https?://(?:github\.com/qyyd5g/.*)$/$doc  #!nonpnt
 hantenglaw.com  #!nonpnt
@@ -3409,7 +3405,6 @@ homiemall.com  #!nonpnt
 hzhcontrols.com  #!nonpnt
 iask.sina.com.cn  #!nonpnt
 /^https?://(?:iknow\.baidu\.com/search\?word=.*)$/$doc  #!nonpnt
-ilvruan.com  #!nonpnt
 investfundhjl.web.app  #!nonpnt
 js.wszjl.com  #!nonpnt
 jump2.bdimg.com  #!nonpnt
@@ -3551,7 +3546,6 @@ bugzj.com  #!nonpnt
 bunian.cn  #!nonpnt
 caanet.org.cn  #!nonpnt
 cambridgeesolchina.org  #!nonpnt
-cangningmucai.com  #!nonpnt
 captainbed.net  #!nonpnt
 carousell.com.hk  #!nonpnt
 cbedai.net  #!nonpnt
@@ -3674,7 +3668,6 @@ qqtn.com  #!nonpnt
 qqxmail.com  #!nonpnt
 quanmaimai.com  #!nonpnt
 quanmama.com  #!nonpnt
-qxqpw.net  #!nonpnt
 rejoiceblog.com  #!nonpnt
 /^https?://(?:www\.right\.com\.cn/FORUM/search\.php\?.*)$/$doc  #!nonpnt
 ruan8.com  #!nonpnt
@@ -3751,7 +3744,6 @@ yqgmall.com  #!nonpnt
 ytpp.com.cn  #!nonpnt
 yuedidai.com  #!nonpnt
 yunpanjingling.com  #!nonpnt
-yunsijia.com  #!nonpnt
 zaojiance.net  #!nonpnt
 zgxnjc.com  #!nonpnt
 zhaoshang01.com  #!nonpnt
